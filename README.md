@@ -50,4 +50,7 @@
 <a href="https://github.com/vinayakpawar777"><img src="assets/github.png" width="113" alt="GitHub"></a>
 </p>
 
-![Thanks for stopping by! A terminal types exit as shooting stars cross the sky above a pixel cat.](./assets/signoff.gif)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stars-dark.gif">
+  <img width="100%" alt="Thanks for stopping by! A terminal types exit as shooting stars cross the sky above a pixel cat." src="./assets/stars-light.gif">
+</picture>
