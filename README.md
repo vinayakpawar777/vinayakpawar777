@@ -2,7 +2,7 @@
 
 ## `$ whoami` &nbsp; About me
 
-![Hey, I’m Vinayak! Computer Science and Engineering at NIT Delhi, class of 2027. A pixel-art desk overlooking the city at night.](./assets/about.gif)
+![Vinayak Pawar · NIT Delhi · CSE · Class of 2027. Pixel-art desk with a computer, plant, mug and trophy.](./assets/about-desk.gif)
 
 `> build` &nbsp; I work on applied AI and backend systems. I also build small Android tools for things I wish my phone could do.
 
