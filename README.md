@@ -46,3 +46,5 @@
 <a href="https://leetcode.com/u/vinayakpawar777/"><img src="assets/leetcode.png" width="128" alt="LeetCode"></a>
 <a href="https://github.com/vinayakpawar777"><img src="assets/github.png" width="113" alt="GitHub"></a>
 </p>
+
+![Thanks for stopping by! A terminal types exit beside a rooftop cat and the midnight skyline.](./assets/footer.gif)
