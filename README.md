@@ -57,14 +57,14 @@ Away from the keyboard, I play kabaddi. My team won gold at NIT Delhi’s interb
 ## `$ ls ./projects` &nbsp; Featured projects
 
 <p align="center">
-<a href="https://github.com/vinayakpawar777/shapecrunch-bot"><img src="assets/shapecrunch-bot.png" width="49%" alt="Shapecrunch Support Bot — Tracks orders and logs complaints in Hindi, English and Hinglish. Node.js, WhatsApp, Zoho Creator"></a>
-<a href="https://github.com/vinayakpawar777/Market-analysis"><img src="assets/Market-analysis.png" width="49%" alt="Vehicle Resale Prediction — Compares linear regression and random forests on used car and bike prices. Python, scikit-learn, pandas"></a>
+<a href="https://github.com/vinayakpawar777/shapecrunch-bot"><img src="assets/shapecrunch-bot.gif" width="49%" alt="Shapecrunch Support Bot — Tracks orders and logs complaints in Hindi, English and Hinglish. Node.js, WhatsApp, Zoho Creator"></a>
+<a href="https://github.com/vinayakpawar777/Market-analysis"><img src="assets/Market-analysis.gif" width="49%" alt="Vehicle Resale Prediction — Compares linear regression and random forests on used car and bike prices. Python, scikit-learn, pandas"></a>
 <br>
-<a href="https://github.com/vinayakpawar777/Rag-app"><img src="assets/Rag-app.png" width="49%" alt="Mini RAG — Answers questions about uploaded files and cites the passages it used. Gemini, Pinecone, Node.js"></a>
-<a href="https://github.com/vinayakpawar777/Sidepress"><img src="assets/Sidepress.png" width="49%" alt="Sidepress — Maps one Vivo S1 button to three custom shortcuts without root or internet. Java, Android SDK"></a>
+<a href="https://github.com/vinayakpawar777/Rag-app"><img src="assets/Rag-app.gif" width="49%" alt="Mini RAG — Answers questions about uploaded files and cites the passages it used. Gemini, Pinecone, Node.js"></a>
+<a href="https://github.com/vinayakpawar777/Sidepress"><img src="assets/Sidepress.gif" width="49%" alt="Sidepress — Maps one Vivo S1 button to three custom shortcuts without root or internet. Java, Android SDK"></a>
 <br>
-<a href="https://github.com/vinayakpawar777/Newtonite"><img src="assets/Newtonite.png" width="49%" alt="Newtonite OpsBoard — Catches conflicting edits and prevents duplicate tasks on repeat submissions. TypeScript, REST API"></a>
-<a href="https://github.com/vinayakpawar777/Infollion-task"><img src="assets/Infollion-task.png" width="49%" alt="Load Balancer Simulator — Shows which clients switch servers when a node joins or leaves a hash ring. Node.js, Express, Consistent hashing"></a>
+<a href="https://github.com/vinayakpawar777/Newtonite"><img src="assets/Newtonite.gif" width="49%" alt="Newtonite OpsBoard — Catches conflicting edits and prevents duplicate tasks on repeat submissions. TypeScript, REST API"></a>
+<a href="https://github.com/vinayakpawar777/Infollion-task"><img src="assets/Infollion-task.gif" width="49%" alt="Load Balancer Simulator — Shows which clients switch servers when a node joins or leaves a hash ring. Node.js, Express, Consistent hashing"></a>
 <br>
 </p>
 
