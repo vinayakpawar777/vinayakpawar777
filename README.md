@@ -18,11 +18,11 @@
 ## `$ cat stack.txt` &nbsp; Tech stack
 
 <p align="center">
-<img src="assets/stack-languages.gif" width="49%" alt="LANGUAGES — Python, C++, Java, TypeScript, JavaScript, SQL">
-<img src="assets/stack-ai.gif" width="49%" alt="AI &amp; DATA — PyTorch, scikit-learn, OpenCV, pandas, NumPy">
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-languages-dark.png"><img src="./assets/stack-languages-light.png" width="49%" alt="LANGUAGES — Python, C++, Java, TypeScript, JavaScript, SQL"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-ai-dark.png"><img src="./assets/stack-ai-light.png" width="49%" alt="AI &amp; DATA — PyTorch, scikit-learn, OpenCV, pandas, NumPy"></picture>
 <br>
-<img src="assets/stack-web.gif" width="49%" alt="WEB &amp; MOBILE — Node.js, React, Android">
-<img src="assets/stack-tools.gif" width="49%" alt="DATABASES &amp; TOOLS — PostgreSQL, MySQL, Git, Postman, Pinecone">
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-web-dark.png"><img src="./assets/stack-web-light.png" width="49%" alt="WEB &amp; MOBILE — Node.js, React, Android"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-tools-dark.png"><img src="./assets/stack-tools-light.png" width="49%" alt="DATABASES &amp; TOOLS — PostgreSQL, MySQL, Git, Postman, Pinecone"></picture>
 </p>
 
 ## `$ ls ./projects` &nbsp; Featured projects
