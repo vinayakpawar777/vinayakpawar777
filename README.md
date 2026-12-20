@@ -2,11 +2,15 @@
 
 ## `$ whoami` &nbsp; About me
 
-Hey, I’m **Vinayak Pawar**, a Computer Science and Engineering student at **NIT Delhi** (class of 2027). I work on applied AI and backend systems, and I like building small Android tools for everyday use.
+![Hey, I’m Vinayak! Computer Science and Engineering at NIT Delhi, class of 2027. A pixel-art desk overlooking the city at night.](./assets/about.gif)
 
-During my internship at **Shapecrunch**, I worked on multilingual customer support and computer vision for custom footwear. These days I’m exploring how AI agents can decide when they need to look up more information.
+`> build` &nbsp; I work on applied AI and backend systems. I also build small Android tools for things I wish my phone could do.
 
-Away from the keyboard, I play kabaddi. My team won gold at NIT Delhi’s interbranch competition.
+`> experience` &nbsp; At Shapecrunch, I built a multilingual support bot and used computer vision to measure feet for custom footwear.
+
+`> research` &nbsp; I’m exploring a question about AI agents. When should an agent look up more information, and when does it already have enough to answer?
+
+`> offline` &nbsp; I play kabaddi. My team won gold at NIT Delhi’s interbranch competition.
 
 ## `$ cat stack.txt` &nbsp; Tech stack
 
