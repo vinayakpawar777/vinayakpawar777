@@ -56,25 +56,25 @@ Away from the keyboard, I play kabaddi. My team won gold at NIT Delhi’s interb
 
 ## `$ ls ./projects` &nbsp; Featured projects
 
-`01` **[Shapecrunch Support Bot](https://github.com/vinayakpawar777/shapecrunch-bot)** · Node.js · WhatsApp · Zoho Creator<br>
-Helps customers track orders and report issues in Hindi, English or Hinglish. The bot turns each complaint into a structured record for the support team.
-
-`02` **[Vehicle Resale Price Prediction](https://github.com/vinayakpawar777/Market-analysis)** · Python · scikit-learn<br>
-Compared linear regression and random forests on used car and bike listings to see how age, mileage, fuel type and brand affect resale prices.
-
-`03` **[Mini RAG](https://github.com/vinayakpawar777/Rag-app)** · Node.js · Pinecone · Gemini<br>
-Ask questions about uploaded documents and follow numbered citations back to the passages behind each answer.
-
-`04` **[Sidepress](https://github.com/vinayakpawar777/Sidepress)** · Java · Android<br>
-Turns the Vivo S1’s Assistant button into three customizable shortcuts. Tap once, twice or three times to launch a different action, offline and without root.
-
-`05` **[Newtonite OpsBoard](https://github.com/vinayakpawar777/Newtonite)** · TypeScript<br>
-Flags conflicting edits when two people update the same task and prevents duplicate submissions when a request is retried.
+<p align="center">
+<a href="https://github.com/vinayakpawar777/shapecrunch-bot"><img src="assets/shapecrunch-bot.png" width="49%" alt="Shapecrunch Support Bot — Tracks orders and logs complaints in Hindi, English and Hinglish. Node.js, WhatsApp, Zoho Creator"></a>
+<a href="https://github.com/vinayakpawar777/Market-analysis"><img src="assets/Market-analysis.png" width="49%" alt="Vehicle Resale Prediction — Compares linear regression and random forests on used car and bike prices. Python, scikit-learn, pandas"></a>
+<br>
+<a href="https://github.com/vinayakpawar777/Rag-app"><img src="assets/Rag-app.png" width="49%" alt="Mini RAG — Answers questions about uploaded files and cites the passages it used. Gemini, Pinecone, Node.js"></a>
+<a href="https://github.com/vinayakpawar777/Sidepress"><img src="assets/Sidepress.png" width="49%" alt="Sidepress — Maps one Vivo S1 button to three custom shortcuts without root or internet. Java, Android SDK"></a>
+<br>
+<a href="https://github.com/vinayakpawar777/Newtonite"><img src="assets/Newtonite.png" width="49%" alt="Newtonite OpsBoard — Catches conflicting edits and prevents duplicate tasks on repeat submissions. TypeScript, REST API"></a>
+<a href="https://github.com/vinayakpawar777/Infollion-task"><img src="assets/Infollion-task.png" width="49%" alt="Load Balancer Simulator — Shows which clients switch servers when a node joins or leaves a hash ring. Node.js, Express, Consistent hashing"></a>
+<br>
+</p>
 
 [Browse all repositories →](https://github.com/vinayakpawar777?tab=repositories)
 
 ## `$ ./connect` &nbsp; Contact me
 
-Working on AI, backend systems or Android tools? Send me a message on LinkedIn.
-
-**[LinkedIn](https://www.linkedin.com/in/vinayak-pawar-46783b229/)** &nbsp; · &nbsp; **[LeetCode](https://leetcode.com/u/vinayakpawar777/)** &nbsp; · &nbsp; **[GitHub](https://github.com/vinayakpawar777)**
+<p>
+<a href="https://www.linkedin.com/in/vinayak-pawar-46783b229/"><img src="assets/linkedin.png" width="122" alt="LinkedIn"></a>
+<a href="mailto:vinayakp7jul@gmail.com"><img src="assets/gmail.png" width="240" alt="vinayakp7jul@gmail.com"></a>
+<a href="https://leetcode.com/u/vinayakpawar777/"><img src="assets/leetcode.png" width="128" alt="LeetCode"></a>
+<a href="https://github.com/vinayakpawar777"><img src="assets/github.png" width="113" alt="GitHub"></a>
+</p>
